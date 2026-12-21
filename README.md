@@ -1,10 +1,10 @@
 <picture><source media="(max-width: 660px)" srcset="horizon-sm.png"><img src="horizon.png" width="100%" alt="Ashwani Kumar Singh | Noida, Uttar Pradesh | Business analysis, data, credit and finance"></picture>
 
 <p align="center">
-  <a href="www.linkedin.com/in/ashwani-singh-202b9b285"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-linkedin.png" width="42%"><img src="./art/nav-linkedin.png" width="132" alt="LinkedIn"></picture></a>
-  <a href="mailto:ashwanisingh6386818653@gmail.com"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./nav-email.png" width="42%"><img src="./art/nav-email.png" width="132" alt="Email"></picture></a>
-  <a href="#project-library"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-library.png" width="42%"><img src="./art/nav-library.png" width="132" alt="Library"></picture></a>
-  <a href="#about"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-about.png" width="42%"><img src="./art/nav-about.png" width="132" alt="About"></picture></a>
+  <a href="www.linkedin.com/in/ashwani-singh-202b9b285"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="nav-linkedin.png" width="42%"><img src="nav-linkedin.png" width="132" alt="LinkedIn"></picture></a>
+  <a href="mailto:ashwanisingh6386818653@gmail.com"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="nav-email.png" width="42%"><img src="nav-email.png" width="132" alt="Email"></picture></a>
+  <a href="#project-library"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="nav-library.png" width="42%"><img src="nav-library.png" width="132" alt="Library"></picture></a>
+  <a href="#about"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="nav-about.png" width="42%"><img src="nav-about.png" width="132" alt="About"></picture></a>
 </p>
 
 ## Selected work

@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="www.linkedin.com/in/ashwani-singh-202b9b285"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-linkedin.png" width="42%"><img src="./art/nav-linkedin.png" width="132" alt="LinkedIn"></picture></a>
-  <a href="mailto:ashwanisingh6386818653@gmail.com"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-email.png" width="42%"><img src="./art/nav-email.png" width="132" alt="Email"></picture></a>
+  <a href="mailto:ashwanisingh6386818653@gmail.com"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./nav-email.png" width="42%"><img src="./art/nav-email.png" width="132" alt="Email"></picture></a>
   <a href="#project-library"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-library.png" width="42%"><img src="./art/nav-library.png" width="132" alt="Library"></picture></a>
   <a href="#about"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-about.png" width="42%"><img src="./art/nav-about.png" width="132" alt="About"></picture></a>
 </p>

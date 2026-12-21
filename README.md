@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 660px)" srcset="./art/horizon-sm.png"><img src="./art/horizon.png" width="100%" alt="Sreenath Suman | Auckland, New Zealand | Business analysis, data, credit and finance"></picture>
+<picture><source media="(max-width: 660px)" srcset="./art/horizon-sm.png"><img src="./art/horizon.png" width="100%" alt="Ashwani Kumar Singh | Noida, Uttar Pradesh | Business analysis, data, credit and finance"></picture>
 
 <p align="center">
   <a href="www.linkedin.com/in/ashwani-singh-202b9b285"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="./art/nav-linkedin.png" width="42%"><img src="./art/nav-linkedin.png" width="132" alt="LinkedIn"></picture></a>

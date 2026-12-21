@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 660px)" srcset="horippzon-sm.png"><img src="horizon.png" width="100%" alt="Ashwani Kumar Singh | Noida, Uttar Pradesh | Business analysis, data, credit and finance"></picture>
+<picture><source media="(max-width: 660px)" srcset="horizon-sm.png"><img src="hoooorizon.png" width="100%" alt="Ashwani Kumar Singh | Noida, Uttar Pradesh | Business analysis, data, credit and finance"></picture>
 
 <p align="center">
   <a href="www.linkedin.com/in/ashwani-singh-202b9b285"><picture><source media="(min-width: 435px) and (max-width: 615px)" srcset="nav-linkedin.png" width="42%"><img src="nav-linkedin.png" width="132" alt="LinkedIn"></picture></a>
